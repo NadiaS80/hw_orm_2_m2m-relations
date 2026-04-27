@@ -73,7 +73,7 @@ TEMPLATES = [
 WSGI_APPLICATION = 'website.wsgi.application'
 
 
-USER_PASSWORD = '0819'
+USER_PASSWORD = ''
 
 DATABASES = {
     'default': {
