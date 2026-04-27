@@ -73,14 +73,19 @@ TEMPLATES = [
 WSGI_APPLICATION = 'website.wsgi.application'
 
 
+USER_PASSWORD = '0819'
+
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME': 'netology_m2m_relations',
         'HOST': '127.0.0.1',
         'PORT': '5432',
+        'USER': 'postgres',
+        'PASSWORD': USER_PASSWORD,
     }
 }
+
 
 # Password validation
 # https://docs.djangoproject.com/en/2.1/ref/settings/#auth-password-validators
